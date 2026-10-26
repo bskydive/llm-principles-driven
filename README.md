@@ -24,6 +24,11 @@ I call my approach PrinciplesDriven. In it, the principles provide a basis for a
 
 I have also found the principles useful for sharing my experience and finding an existing rule corpus or set of principles suited to my tasks more quickly. My experience and rule corpus are now collected in a concise, carefully reviewed form. I know my way around them and can use or discuss them without a learning curve.
 
+## TODO
+
+* review and fix english translation
+* make live audit report evidence
+
 ## How to ask questions
 
 * [linkedin](https://www.linkedin.com/in/stepanovv)
