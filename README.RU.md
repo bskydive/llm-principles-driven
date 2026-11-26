@@ -63,7 +63,6 @@
 | [07-integration.md](./RU/audit-v17-modular/07-integration.md)                                | Объединение и проверка полноты по ключам                       |
 | [08-templates.md](./RU/audit-v17-modular/08-templates.md)                                    | Формы control, пакетов, критериев, планов, сценариев и handoff |
 | [09-review.md](./RU/audit-v17-modular/09-review.md)                                          | Авторская проверка комплекта и явно непроверенные свойства     |
-| [Копия промпта](./RU/audit-v17-modular/source/17.prompt-audit.workspace-rules-principles.md) | Исходник v17 для сверки модульного комплекта                   |
 
 ## TODO
 
