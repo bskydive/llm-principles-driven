@@ -29,6 +29,13 @@ I call my approach PrinciplesDriven. In it, the principles provide a basis for a
 
 I have also found the principles useful for sharing my experience and finding an existing rule corpus or set of principles suited to my tasks more quickly. My experience and rule corpus are now collected in a concise, carefully reviewed form. I know my way around them and can use or discuss them without a learning curve.
 
+## Implementation
+
+These principles can be used as:
+* a foundation for creating skills and rules for personal use
+* a `constitution` artifact within a more complex framework of specifications and skills [Github Spek kit](https://github.com/github/spec-kit/tree/main)
+* a standalone audit skill and an extension of the [Fission-AI/OpenSpec](https://github.com/Fission-AI/openspec) framework’s rules
+
 ## TODO
 
 * review and fix english translation
